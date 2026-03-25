@@ -1,0 +1,10 @@
+D:\Downloads\POO\4\4\bin\Debug\4.exe.config
+D:\Downloads\POO\4\4\bin\Debug\4.exe
+D:\Downloads\POO\4\4\bin\Debug\4.pdb
+D:\Downloads\POO\4\4\obj\Debug\4.csproj.AssemblyReference.cache
+D:\Downloads\POO\4\4\obj\Debug\_4.Form1.resources
+D:\Downloads\POO\4\4\obj\Debug\_4.Properties.Resources.resources
+D:\Downloads\POO\4\4\obj\Debug\4.csproj.GenerateResource.cache
+D:\Downloads\POO\4\4\obj\Debug\4.csproj.CoreCompileInputs.cache
+D:\Downloads\POO\4\4\obj\Debug\4.exe
+D:\Downloads\POO\4\4\obj\Debug\4.pdb
